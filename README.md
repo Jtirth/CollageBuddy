@@ -1,0 +1,2 @@
+# CollageBuddy
+studybuddy orinal webapp
